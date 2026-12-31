@@ -1,0 +1,15 @@
+[project]
+name = "langchain-openai-app"
+version = "0.1.0"
+description = "LangChain + OpenAI starter project managed with uv"
+readme = "README.md"
+authors = [
+    { name = "tongboomon", email = "homeprotector1295@gmail.com" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "ipykernel>=7.3.0",
+    "langchain>=1.4.10",
+    "langchain-openai>=1.7.4",
+    "python-dotenv>=1.2.5",
+]
